@@ -1,4 +1,4 @@
-image: node:9-stretch
+image: node:22-bookworm
 
 before_script:
   - node --version
