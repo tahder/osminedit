@@ -4,8 +4,8 @@
   "description": "Web tool for editing OpenStreetMap building indoors data",
   "main": "index.js",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "react-scripts --openssl-legacy-provider start",
+    "build": "react-scripts --openssl-legacy-provider build",
     "test": "react-scripts test",
     "doc": "npm run doc:js:check && npm run doc:js",
     "doc:js": "documentation build ./src/*.js ./src/ctrl ./src/model ./src/view -f html -o doc/ --shallow",
@@ -85,6 +85,9 @@
     "react-scripts": "2.1.5",
     "react-three-state-checkbox": "^1.2.2",
     "xml2js": "^0.4.19"
+  },
+  "overrides": {
+    "domutils": "4.1.0"
   },
   "devDependencies": {
     "assert": "^1.5.0",

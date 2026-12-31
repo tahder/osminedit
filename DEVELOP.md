@@ -6,7 +6,7 @@ This application is based on web technologies, and mainly written in ECMAScript 
 ## Dependencies
 
 You need to install the given tools before starting:
-* NodeJS (>= 9) - [Documentation](https://nodejs.org/en/download/)
+* Node.js 22 (22.12 or later) with npm - [Documentation](https://nodejs.org/en/download/)
 * Transifex CLI - [Documentation](https://docs.transifex.com/client/installing-the-client)
 
 
